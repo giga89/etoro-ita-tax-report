@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eToro Italian Tax Report</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 880px; margin: 0 auto; padding: 1.5rem;
+    line-height: 1.5;
+  }
+  h1 { margin-top: 0; }
+  .card {
+    border: 1px solid #8884; border-radius: 8px;
+    padding: 1rem 1.25rem; margin: 1rem 0;
+    background: #fff1;
+  }
+  .row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin: .5rem 0; }
+  label { font-weight: 600; min-width: 12rem; }
+  input[type=file] { flex: 1; min-width: 16rem; }
+  button {
+    padding: .6rem 1.2rem; border: 0; border-radius: 6px;
+    background: #2563eb; color: white; font-weight: 600; cursor: pointer;
+    font-size: 1rem;
+  }
+  button:disabled { background: #888; cursor: not-allowed; }
+  #log {
+    background: #0a0a0a; color: #b6f4b6;
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: .85rem; padding: 1rem; border-radius: 6px;
+    height: 14rem; overflow: auto; white-space: pre-wrap;
+  }
+  #downloads a {
+    display: inline-block; margin: .25rem .5rem .25rem 0;
+    padding: .35rem .8rem; border: 1px solid #2563eb; border-radius: 4px;
+    text-decoration: none; color: #2563eb;
+  }
+  .muted { color: #888; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>eToro &mdash; Report fiscale italiano</h1>
+<p class="muted">
+  Tool open-source che trasforma l'estratto eToro nei totali da riportare nel
+  <strong>Modello 730</strong> (quadri T/M/D/W) o <strong>Modello Redditi PF</strong>
+  (quadri RT/RM/RL/RW/CE). Tutto gira <strong>nel tuo browser</strong>: nessun
+  file viene caricato online. &mdash;
+  <a href="https://github.com/giga89/etoro-ita-tax-report" target="_blank">sorgente su GitHub</a>
+</p>
+
+<div class="card">
+  <div class="row">
+    <label for="xlsx">Estratto eToro (.xlsx) *</label>
+    <input id="xlsx" type="file" accept=".xlsx">
+  </div>
+  <div class="row">
+    <label for="pdf">eToro taxreport (.pdf) &mdash; opzionale</label>
+    <input id="pdf" type="file" accept=".pdf">
+  </div>
+  <div class="row">
+    <label for="year">Anno fiscale</label>
+    <input id="year" type="number" value="2025" min="2020" max="2030" style="width:8rem">
+  </div>
+  <div class="row">
+    <button id="run" disabled>Caricamento Pyodide&hellip;</button>
+    <span id="status" class="muted"></span>
+  </div>
+</div>
+
+<div class="card">
+  <strong>Log</strong>
+  <div id="log"></div>
+</div>
+
+<div class="card" id="results" style="display:none">
+  <strong>Output</strong>
+  <div id="downloads"></div>
+</div>
+
+<p class="muted">
+  &copy; 2026 &mdash; Distribuito sotto licenza MIT. Niente di tutto questo
+  costituisce consulenza fiscale; verifica sempre con un commercialista.
+</p>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>

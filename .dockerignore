@@ -1,0 +1,8 @@
+.venv
+analysis
+input_*
+output_*
+tassetrading_*
+__pycache__
+*.pyc
+.git

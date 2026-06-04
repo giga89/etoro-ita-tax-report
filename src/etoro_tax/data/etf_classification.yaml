@@ -1,0 +1,35 @@
+# ETF classification: distinguishes UCITS-harmonised ETFs (ARM) from
+# non-harmonised ones (non-ARM) for Italian taxation purposes.
+# Add new ISINs here as they appear in the eToro statement.
+#
+# regime: ARM | NON_ARM | ETC (gold ETC behaves like ARM for Tasse Trading 2025)
+# paese:  ISO country code of the fund domicile
+isins:
+  IE00B0M63177:
+    name: iShares MSCI Emerging Markets UCITS ETF (Dist)
+    regime: ARM
+    paese: IE
+  IE00B14X4T88:
+    name: iShares Asia Pacific Dividend UCITS ETF
+    regime: ARM
+    paese: IE
+  IE00B1TXHL60:
+    name: iShares Listed Private Equity UCITS ETF
+    regime: ARM
+    paese: IE
+  IE00B579F325:
+    name: Invesco Physical Gold ETC
+    regime: ETC
+    paese: IE
+  IE00B6R52036:
+    name: iShares Gold Producers UCITS ETF
+    regime: ARM
+    paese: IE
+  IE00BYXYYP94:
+    name: iShares USD Short Duration Corp Bond UCITS ETF
+    regime: ARM
+    paese: IE
+  DE000A0F5UJ7:
+    name: iShares STOXX Europe 600 Banks UCITS ETF
+    regime: ARM
+    paese: DE

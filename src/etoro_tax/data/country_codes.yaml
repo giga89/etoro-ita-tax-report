@@ -1,0 +1,32 @@
+# Map from ISIN country prefix and other identifiers to the Italian AdE
+# "Codice Stato Estero" used in quadri RL / RM / RW.
+# Source: AdE tabella elenco stati esteri.
+country_codes:
+  US: {code: "069", name: "Stati Uniti d'America"}
+  GB: {code: "031", name: "Regno Unito"}
+  IE: {code: "040", name: "Irlanda"}
+  AU: {code: "007", name: "Australia"}
+  GG: {code: "201", name: "Guernsey"}
+  KY: {code: "211", name: "Isole Cayman"}
+  DE: {code: "094", name: "Germania"}
+  FR: {code: "029", name: "Francia"}
+  JE: {code: "202", name: "Jersey"}
+  CN: {code: "016", name: "Cina"}
+  DK: {code: "021", name: "Danimarca"}
+  CA: {code: "013", name: "Canada"}
+  IT: {code: "086", name: "Italia"}
+  HK: {code: "103", name: "Hong Kong"}
+  SA: {code: "094", name: "Arabia Saudita"}   # placeholder, verify
+  CH: {code: "071", name: "Svizzera"}
+  NL: {code: "050", name: "Paesi Bassi"}
+  ES: {code: "067", name: "Spagna"}
+  JP: {code: "071", name: "Giappone"}
+  LU: {code: "092", name: "Lussemburgo"}
+  BM: {code: "207", name: "Bermuda"}
+  KR: {code: "084", name: "Corea del Sud"}
+  IN: {code: "114", name: "India"}
+  BR: {code: "011", name: "Brasile"}
+
+# Italian dividend withholding (already taxed at source): exempt from quadri,
+# reported separately as "DIVIDENDI ITALIANI gia' soggetti a tassazione".
+italian_isin_prefix: "IT"

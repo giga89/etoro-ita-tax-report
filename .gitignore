@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Dati personali e materiale di analisi (NON committare)
+input_*/
+output_*/
+tassetrading_*/
+analysis/
+*.xlsx
+*.pdf
+!docs/**/*.pdf
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Build
+build/
+dist/
